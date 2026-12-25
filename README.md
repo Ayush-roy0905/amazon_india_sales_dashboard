@@ -1,5 +1,5 @@
 # Amazon India Sales Dashboard
-**Student:** Ayushkanti Roy  | **Tool used:** Excel
+ Ayushkanti Roy  | **Tool used:** Excel
 
 ## 1. Project Overview
 
